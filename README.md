@@ -506,3 +506,50 @@ https://github.com/rijab394158-alt/Warehouse-Asset-Management-System
 Warehouse Asset Management System
 
 Developed as a warehouse asset management prototype.
+
+---
+
+## Screenshots
+
+### Login
+![Login](docs/screenshots/Login.png)
+
+### Dashboard
+![Dashboard](docs/screenshots/Dashboard.png)
+
+### Asset Management
+![Assets](docs/screenshots/Assets.png)
+
+### Categories
+![Categories](docs/screenshots/Categories.png)
+
+### Employees
+![Employees](docs/screenshots/Employees.png)
+
+### Assignments
+![Assignments](docs/screenshots/Assignments.png)
+
+### Maintenance
+![Maintenance](docs/screenshots/Maintainance.png)
+
+### Reports
+![Reports](docs/screenshots/Reports.png)
+
+### Users
+![Users](docs/screenshots/Users.png)
+
+### Activity Logs
+![ActivityLogs](docs/screenshots/ActivityLogs.png)
+
+### Data Management
+![Data Management](<docs/screenshots/Data management.png>)
+
+---
+
+## Demonstration Videos
+
+1. [Demo Video 1](docs/demovideos/28.11.2026_14.40.40_REC.mp4)
+2. [Demo Video 2](docs/demovideos/28.11.2026_14.41.55_REC.mp4)
+3. [Demo Video 3](docs/demovideos/28.11.2026_14.46.09_REC.mp4)
+4. [Demo Video 4](docs/demovideos/28.11.2026_14.49.57_REC.mp4)
+5. [Demo Video 5](docs/demovideos/28.11.2026_15.38.31_REC.mp4)
